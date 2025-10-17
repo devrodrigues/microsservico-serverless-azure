@@ -1,0 +1,35 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "httpValidaCpf", "httpValidaCpf\httpValidaCpf.csproj", "{5DBD1102-2D2E-C54B-64B7-32C6CFB23C04}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{EC94DFD6-AD6D-4F3D-BB4E-859B20914B0B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HttpValidaCpf.Tests", "tests\HttpValidaCpf.Tests\HttpValidaCpf.Tests.csproj", "{CF9885B9-F8CB-4973-8B35-F9F96AD790E9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5DBD1102-2D2E-C54B-64B7-32C6CFB23C04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5DBD1102-2D2E-C54B-64B7-32C6CFB23C04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5DBD1102-2D2E-C54B-64B7-32C6CFB23C04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5DBD1102-2D2E-C54B-64B7-32C6CFB23C04}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF9885B9-F8CB-4973-8B35-F9F96AD790E9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF9885B9-F8CB-4973-8B35-F9F96AD790E9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF9885B9-F8CB-4973-8B35-F9F96AD790E9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF9885B9-F8CB-4973-8B35-F9F96AD790E9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {279153A5-22E1-4C9A-A53C-ED8A484775D6}
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{CF9885B9-F8CB-4973-8B35-F9F96AD790E9} = {EC94DFD6-AD6D-4F3D-BB4E-859B20914B0B}
+	EndGlobalSection
+EndGlobal

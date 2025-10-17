@@ -1,0 +1,138 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\vrf92\\OneDrive\\Área de Trabalho\\microsservico-serverless-azure\\tests\\HttpValidaCpf.Tests\\HttpValidaCpf.Tests.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\vrf92\\OneDrive\\Área de Trabalho\\microsservico-serverless-azure\\httpValidaCpf\\httpValidaCpf.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\vrf92\\OneDrive\\Área de Trabalho\\microsservico-serverless-azure\\httpValidaCpf\\httpValidaCpf.csproj",
+        "projectName": "httpValidaCpf",
+        "projectPath": "C:\\Users\\vrf92\\OneDrive\\Área de Trabalho\\microsservico-serverless-azure\\httpValidaCpf\\httpValidaCpf.csproj",
+        "packagesPath": "C:\\Users\\vrf92\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\vrf92\\OneDrive\\Área de Trabalho\\microsservico-serverless-azure\\httpValidaCpf\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\vrf92\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.NET.Sdk.Functions": {
+              "target": "Package",
+              "version": "[4.6.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\vrf92\\OneDrive\\Área de Trabalho\\microsservico-serverless-azure\\tests\\HttpValidaCpf.Tests\\HttpValidaCpf.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\vrf92\\OneDrive\\Área de Trabalho\\microsservico-serverless-azure\\tests\\HttpValidaCpf.Tests\\HttpValidaCpf.Tests.csproj",
+        "projectName": "HttpValidaCpf.Tests",
+        "projectPath": "C:\\Users\\vrf92\\OneDrive\\Área de Trabalho\\microsservico-serverless-azure\\tests\\HttpValidaCpf.Tests\\HttpValidaCpf.Tests.csproj",
+        "packagesPath": "C:\\Users\\vrf92\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\vrf92\\OneDrive\\Área de Trabalho\\microsservico-serverless-azure\\tests\\HttpValidaCpf.Tests\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\vrf92\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\vrf92\\OneDrive\\Área de Trabalho\\microsservico-serverless-azure\\httpValidaCpf\\httpValidaCpf.csproj": {
+                "projectPath": "C:\\Users\\vrf92\\OneDrive\\Área de Trabalho\\microsservico-serverless-azure\\httpValidaCpf\\httpValidaCpf.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.10.0, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.5.3, )"
+            },
+            "xunit.runner.visualstudio": {
+              "target": "Package",
+              "version": "[2.5.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.121/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
